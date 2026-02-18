@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<h1>Image Gallery</h1>
+<input type="text" id="searchInput" placeholder="Search images...">
+<div class="buttons">
+    <button class="active" data-category="all">All</button>
+    <button data-category="nature">Nature</button>
+    <button data-category="city">City</button>
+    <button data-category="travel">Travel</button>
+</div>
+<div class="gallery">
+    <div class="card" data-category="nature" data-title="Mountain">
+        <img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg">
+    </div>
+    <div class="card" data-category="nature" data-title="Forest">
+        <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg">
+    </div>
+    <div class="card" data-category="nature" data-title="Waterfall">
+        <img src="https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg">
+    </div>
+    <div class="card" data-category="nature" data-title="Sunset">
+        <img src="https://images.pexels.com/photos/462118/pexels-photo-462118.jpeg">
+    </div>
+    <div class="card" data-category="city" data-title="City Night">
+        <img src="https://images.pexels.com/photos/169647/pexels-photo-169647.jpeg">
+    </div>
+    <div class="card" data-category="city" data-title="Skyscraper">
+        <img src="https://images.pexels.com/photos/373912/pexels-photo-373912.jpeg">
+    </div>
+    <div class="card" data-category="city" data-title="Urban Street">
+        <img src="https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg">
+    </div>
+    <div class="card" data-category="city" data-title="Bridge">
+        <img src="https://images.pexels.com/photos/449627/pexels-photo-449627.jpeg">
+    </div>
+    <div class="card" data-category="travel" data-title="Beach">
+        <img src="https://images.pexels.com/photos/457882/pexels-photo-457882.jpeg">
+    </div>
+    <div class="card" data-category="travel" data-title="Paris">
+        <img src="https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg">
+    </div>
+    <div class="card" data-category="travel" data-title="Mountain Road">
+        <img src="https://images.pexels.com/photos/672358/pexels-photo-672358.jpeg">
+    </div>
+    <div class="card" data-category="travel" data-title="Desert">
+        <img src="https://images.pexels.com/photos/248771/pexels-photo-248771.jpeg">
+    </div>
+</div>
+<div class="modal" id="modal">
+    <span id="close">&times;</span>
+    <img id="modalImg">
+</div>
+</body>
+</html>
